@@ -56,7 +56,7 @@ typedef struct {
     void     (*cpu_get_vendor)(char* out_vendor13);
     uint32_t (*cpu_get_features)(void);
 
-        // Графическая подсистема v0.3 (SIMPDISP.ADR)
+    // Graphics subsystem v0.3 (SIMPDISP.ADR)
     int  (*hal_set_video_mode)(uint8_t mode);
     int  (*disp_set_graphics)(void);
     void (*disp_set_text)(void);
