@@ -1,4 +1,4 @@
-Biohazard Studios AkrylOS v0.1
+Biohazard Studios AkrylOS v0.6g-preX
 
 EN: Simple operating system made in google AI mode (free Gemini in search)
 RU: Простая операционная система, сделанная через гугловский Режим ИИ (бесплатный Gemini в поисковике)
