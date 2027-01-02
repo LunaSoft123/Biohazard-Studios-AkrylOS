@@ -5,7 +5,7 @@ RU: Простая операционная система, сделанная �
 
 ВНИМАНИЕ! / WARNING!
 
-EN: May contain bad maked sources by AI and unstable behavior OS
+EN: May contain bad maked sources by AI and unstable working OS
 RU: Может содержать плохо сделанные исходники от ИИ и нестабильную работу ОС
 
 .krn - kernel programs / приложения ядра
