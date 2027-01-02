@@ -1,3 +1,5 @@
+![screenshot](https://github.com/LunaSoft123/Biohazard-Studios-AkrylOS/blob/0.1/AkrylOSpreview.png)
+
 Biohazard Studios AkrylOS v0.6g-preX
 
 EN: Simple operating system made in google AI mode (free Gemini in search)
